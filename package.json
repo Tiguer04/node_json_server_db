@@ -1,0 +1,15 @@
+{
+  "name": "proyecto-json-server",
+  "version": "1.0.0",
+  "description": "Armaremos un pequeño servidor con informacion de cursos",
+  "license": "ISC",
+  "author": "Miguel Cardenas",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "json-server --watch db.json"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.14"
+  }
+}
